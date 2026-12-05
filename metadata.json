@@ -1,0 +1,6 @@
+{
+  "name": "Nak Vegas",
+  "description": "Discover Nakuru, Kenya — Lake Nakuru National Park, Menengai Crater, Lord Egerton Castle, Hyrax Hill Museum, Rift Valley dining, nightlife, and visitor guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
